@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Sidebar from './components/Sidebar';
-import Header from './components/Navbar'; 
+import   Navbar from './components/Navbar'; 
 import ProductList from './pages/ProductList';
 import ProductDetail from './pages/ProductDetail';
 import AddProduct from './pages/AddProduct';
@@ -27,8 +27,7 @@ function App() {
 
   return (
     <div className="flex flex-col h-screen bg-white">
-      
-    
+      <Navbar/>
       <div className="flex flex-1 overflow-hidden">
         <Sidebar categories={categories} />
         <main className="flex-1 overflow-y-auto p-6 bg-gray-50">
