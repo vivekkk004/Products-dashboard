@@ -1,0 +1,14 @@
+
+
+@import "tailwindcss";
+@layer base {
+  body {
+    background-color: #f8f9fa;
+  }
+}
+.w-full{
+  margin-right: 1rem !important;
+}
+.catgories{
+  text-decoration: none;
+}
