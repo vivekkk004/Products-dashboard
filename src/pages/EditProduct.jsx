@@ -1,18 +1,17 @@
-// src/pages/EditProduct.jsx
 import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import ProductForm from '../components/ProductForm';
 import { updateProduct, getProductById } from '../api/dummyApi';
 
 const EditProduct = () => {
-  // 1. Get the product ID from the URL
+ 
   const { id } = useParams();
   
   const [product, setProduct] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  // 2. Fetch the specific product's data when the component loads
+
   useEffect(() => {
     const fetchProductForEdit = async () => {
       setLoading(true);
@@ -27,11 +26,10 @@ const EditProduct = () => {
       }
     };
     fetchProductForEdit();
-  }, [id]); // Re-run if the ID in the URL ever changes
+  }, [id]);
 
-  // 3. Define the function that will be called when the form is submitted
   const handleUpdateProduct = async (productData) => {
-    // The DummyJSON API will simulate the update and return the "updated" data
+   
     const response = await updateProduct(id, JSON.stringify(productData));
     return response.data;
   };
